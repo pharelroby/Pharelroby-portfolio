@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pharel Fofe — Développeur Full Stack à Douala</title>
-<meta name="description" content="Portfolio de Pharel Fofe, développeur Full Stack et étudiant en Génie Informatique à Douala. Applications web, Python, bases de données, avec un intérêt marqué pour l'IA et la cybersécurité.">
+<title>Pharel Fofe — Développeur web à Douala</title>
+<meta name="description" content="Pharel Fofe, développeur web à Douala. J'aide les entrepreneurs et les particuliers à donner vie à leurs idées numériques : sites, boutiques en ligne et applications.">
 <meta name="author" content="Pharel Fofe">
 <meta name="theme-color" content="#F7F6F2">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Pharel Fofe — Développeur Full Stack">
-<meta property="og:description" content="Je conçois des applications web utiles et soignées, du besoin jusqu'à la mise en ligne.">
+<meta property="og:title" content="Pharel Fofe — Développeur web à Douala">
+<meta property="og:description" content="J'aide les entrepreneurs et les particuliers à donner vie à leurs idées numériques.">
 <meta property="og:image" content="assets/portrait.jpg">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231D4DFF'/%3E%3Cpath d='M23 46V18h12a9 9 0 0 1 0 18H23' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231D4DFF'/%3E%3Cpath d='M23 46V18h12a9 9 0 0 1 0 18H23' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -24,7 +24,7 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Pharel Fofe",
-  "jobTitle": "Développeur Full Stack",
+  "jobTitle": "Développeur web",
   "email": "mailto:fofepharel@gmail.com",
   "address": { "@type": "PostalAddress", "addressLocality": "Douala", "addressCountry": "CM" },
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "IUT de Douala" },
@@ -45,23 +45,22 @@
 
 <!-- ═══════════ NAVIGATION ═══════════ -->
 <header class="nav" id="nav">
-  <div class="nav-inner">
+  <div class="nav-inner" id="nav-inner">
+    <span class="nav-spot" aria-hidden="true"></span>
     <a href="#accueil" class="nav-logo" aria-label="Pharel Fofe — retour à l'accueil">
       <span class="nav-logo-mark" aria-hidden="true">P</span>
       <span class="nav-logo-text">pharel<span>roby</span></span>
     </a>
 
-    <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
+    <nav class="nav-links" aria-label="Navigation principale">
       <span class="nav-indicator" aria-hidden="true"></span>
-      <a href="#a-propos" data-nav>À propos</a>
-      <a href="#expertise" data-nav>Expertise</a>
       <a href="#projets" data-nav>Projets</a>
-      <a href="#parcours" data-nav>Parcours</a>
-      <a href="#approche" data-nav>Approche</a>
-      <a href="#communaute" data-nav>Ressources</a>
+      <a href="#tarifs" data-nav>Tarifs</a>
+      <a href="#a-propos" data-nav>À propos</a>
+      <a href="#ressources" data-nav>Ressources</a>
     </nav>
 
-    <a href="#contact" class="btn btn-dark btn-sm nav-cta" data-nav-cta>Me contacter</a>
+    <a href="#contact" class="btn btn-dark btn-sm nav-cta">Demander un devis</a>
 
     <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu">
       <span></span><span></span>
@@ -70,15 +69,13 @@
 
   <div class="mobile-menu" id="mobile-menu" hidden>
     <nav aria-label="Navigation mobile">
-      <a href="#a-propos"><span>01</span>À propos</a>
-      <a href="#expertise"><span>02</span>Expertise</a>
-      <a href="#projets"><span>03</span>Projets</a>
-      <a href="#parcours"><span>04</span>Parcours</a>
-      <a href="#approche"><span>05</span>Approche</a>
-      <a href="#communaute"><span>06</span>Ressources</a>
-      <a href="#contact"><span>07</span>Contact</a>
+      <a href="#projets"><span>01</span>Projets</a>
+      <a href="#tarifs"><span>02</span>Tarifs</a>
+      <a href="#a-propos"><span>03</span>À propos</a>
+      <a href="#ressources"><span>04</span>Ressources</a>
+      <a href="#contact"><span>05</span>Contact</a>
     </nav>
-    <a href="mailto:fofepharel@gmail.com" class="btn btn-primary">Écrire un e-mail</a>
+    <a href="#contact" class="btn btn-primary">Demander un devis</a>
   </div>
 </header>
 
@@ -88,51 +85,48 @@
 <section class="hero" id="accueil">
   <div class="hero-grid-bg" aria-hidden="true"></div>
   <canvas class="hero-net" id="hero-net" aria-hidden="true"></canvas>
-  <div class="container hero-layout">
 
+  <div class="container hero-layout">
     <div class="hero-copy">
       <p class="status-pill hero-anim" style="--i:0">
         <span class="status-dot" aria-hidden="true"></span>
         Disponible pour de nouveaux projets
       </p>
 
-      <h1 class="hero-title">
-        <span class="line"><span style="--i:1">Je transforme</span></span>
-        <span class="line"><span style="--i:2">des idées en</span></span>
-        <span class="line"><span style="--i:3"><em>solutions web</em></span></span>
-        <span class="line"><span style="--i:4">utiles et soignées.<i class="title-cursor" aria-hidden="true"></i></span></span>
+      <h1 class="hero-title" data-tech-text aria-label="Je donne vie à vos idées numériques.">
+        <span class="hero-line">Je donne vie</span>
+        <span class="hero-line">à vos idées</span>
+        <span class="hero-line"><em>numériques</em>.</span>
       </h1>
 
+      <p class="hero-morph hero-anim" style="--i:4">
+        Je crée des
+        <span class="morph" data-morph="sites vitrines|boutiques en ligne|applications web|plateformes de vote" aria-live="polite">sites vitrines</span>
+        pour les entrepreneurs et les particuliers.
+      </p>
+
       <p class="hero-lead hero-anim" style="--i:5">
-        Je suis <strong>Pharel Fofe</strong>, développeur Full Stack et étudiant en Génie Informatique à Douala.
-        Je construis des applications web modernes, de l'analyse du besoin jusqu'à la mise en ligne.
+        Je suis <strong>Pharel Fofe</strong>, développeur web à Douala. De l'idée à la mise en ligne, je m'occupe de tout.
       </p>
 
       <div class="hero-actions hero-anim" style="--i:6">
-        <a href="#projets" class="btn btn-primary">
-          Découvrir mes projets
+        <a href="#projets" class="btn btn-primary btn-corner">
+          Voir mes réalisations
           <svg class="btn-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </a>
-        <a href="#contact" class="btn btn-ghost">Me contacter</a>
+        <a href="#tarifs" class="btn btn-ghost">Voir les tarifs</a>
       </div>
 
-      <a href="#communaute" class="hero-free hero-anim" style="--i:7">
-        <span class="hero-free-tag">Gratuit</span>
-        <span>CODE FIRST, mon manuel pour débuter en développement web</span>
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-      </a>
-
-      <ul class="hero-socials hero-anim" style="--i:7" aria-label="Réseaux professionnels">
-        <li><a href="https://www.linkedin.com/in/pharel-fofe" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="linkedin.svg" alt="" width="18" height="18"></a></li>
-        <li><a href="https://github.com/pharelroby" target="_blank" rel="noopener" aria-label="GitHub"><img class="icon-invert" src="github-light.svg" alt="" width="18" height="18"></a></li>
-        <li><a href="https://www.instagram.com/pharelroby" target="_blank" rel="noopener" aria-label="Instagram"><img src="instagram.svg" alt="" width="18" height="18"></a></li>
-        <li><a href="https://www.tiktok.com/@pharelroby" target="_blank" rel="noopener" aria-label="TikTok"><img class="icon-invert" src="tiktok-light.svg" alt="" width="18" height="18"></a></li>
-      </ul>
+      <dl class="stats hero-anim" style="--i:7">
+        <div><dt>projets réalisés</dt><dd><span data-count="5">5</span></dd></div>
+        <div><dt>déjà en ligne</dt><dd><span data-count="4">4</span></dd></div>
+        <div><dt>ans de pratique</dt><dd><span data-count="2">2</span>+</dd></div>
+      </dl>
     </div>
 
     <!-- Fenêtre d'éditeur interactive -->
     <div class="hero-visual hero-anim" style="--i:3" id="hero-visual">
-      <div class="editor" id="editor" data-tilt>
+      <div class="editor" id="editor">
         <div class="editor-bar">
           <span class="editor-dots" aria-hidden="true"><i></i><i></i><i></i></span>
           <div class="editor-tabs" role="tablist" aria-label="Fichiers">
@@ -155,7 +149,6 @@
         <div class="editor-status">
           <span><i class="status-dot"></i> main</span>
           <span id="editor-lang">TypeScript</span>
-          <span>UTF-8</span>
           <span class="editor-status-right">Douala, CM</span>
         </div>
       </div>
@@ -172,569 +165,265 @@
         </div>
       </div>
 
-      <div class="float-card float-since" data-float="-0.5" aria-hidden="true">
-        <span class="float-big">2+</span>
-        <span class="float-small">ans de projets<br>depuis 2024</span>
-      </div>
+      <a href="#ressources" class="float-card float-free" data-float="-0.5">
+        <span class="float-free-tag">Gratuit</span>
+        <span class="float-free-text">CODE FIRST<small>mon manuel pour débuter</small></span>
+      </a>
     </div>
-
   </div>
 </section>
 
 <!-- ═══════════ BANDEAU TECHNOLOGIES ═══════════ -->
 <div class="marquee" aria-label="Technologies utilisées">
   <ul class="marquee-track" id="marquee-track">
-    <li>HTML</li>
-    <li>CSS</li>
-    <li>JavaScript</li>
-    <li>TypeScript</li>
-    <li>React</li>
-    <li>Next.js</li>
-    <li>Node.js</li>
-    <li>Python</li>
-    <li>Flask</li>
-    <li>Supabase</li>
-    <li>SQL</li>
-    <li>Tailwind CSS</li>
-    <li>Figma</li>
-    <li>Git</li>
+    <li><img src="html5.svg" alt="" width="20" height="20">HTML</li>
+    <li><img src="css3.svg" alt="" width="20" height="20">CSS</li>
+    <li><img src="javascript.svg" alt="" width="20" height="20">JavaScript</li>
+    <li><img src="reactjs.svg" alt="" width="20" height="20">React</li>
+    <li><span class="mk">N</span>Next.js</li>
+    <li><span class="mk ts">TS</span>TypeScript</li>
+    <li><img src="supabase.svg" alt="" width="20" height="20">Supabase</li>
+    <li><img src="python.svg" alt="" width="20" height="20">Python</li>
+    <li><span class="mk tw">~</span>Tailwind CSS</li>
+    <li><img src="figma.svg" alt="" width="20" height="20">Figma</li>
+    <li><span class="mk node">JS</span>Node.js</li>
   </ul>
 </div>
-
-<!-- ═══════════ À PROPOS ═══════════ -->
-<section class="section" id="a-propos">
-  <div class="container">
-    <header class="section-head reveal">
-      <p class="eyebrow"><span>01</span> À propos</p>
-      <h2>Curieux de nature,<br>développeur par conviction.</h2>
-    </header>
-
-    <div class="bento about-bento" data-stagger>
-      <article class="card about-story reveal">
-        <p class="about-statement">
-          Je crée des applications web <mark>belles, fonctionnelles</mark> et pensées pour les personnes qui les utilisent, afin de résoudre de vrais problèmes.
-        </p>
-        <div class="about-text">
-          <p>Étudiant en Licence de Génie Informatique à l'IUT de Douala, je développe depuis 2024 des projets académiques et personnels : sites vitrines, boutiques en ligne, plateformes SaaS et outils d'apprentissage.</p>
-          <p>Mon approche associe un design soigné à une architecture technique solide. En parallèle, je me forme en autonomie à l'intelligence artificielle, à la cybersécurité et au trading Forex.</p>
-        </div>
-        <a href="PharelFOFECV.png" class="btn btn-ghost btn-sm" download>
-          Télécharger mon CV
-          <svg class="btn-arrow down" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg>
-        </a>
-      </article>
-
-      <figure class="card about-photo gallery reveal" id="gallery" aria-roledescription="carrousel" aria-label="Photos de Pharel Fofe">
-        <div class="gallery-track" id="gallery-track">
-          <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="1 sur 6" style="--bg:url('../photos/portrait-entier.jpg')">
-            <img src="assets/photos/portrait-entier.jpg" alt="Pharel Fofe, portrait dans un miroir" width="749" height="1080" decoding="async" draggable="false">
-            <p class="gallery-cap"><span>portrait</span>Pharel Fofe Feukeng Tanko</p>
-          </div>
-          <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="2 sur 6" style="--bg:url('../photos/mairie.jpg')">
-            <img src="assets/photos/mairie.jpg" alt="Pharel Fofe en costume, avec trois autres personnes devant la mairie de Douala" width="720" height="1280" loading="lazy" decoding="async" draggable="false">
-            <p class="gallery-cap"><span>mairie de Douala</span>Côté professionnel</p>
-          </div>
-          <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="3 sur 6" style="--bg:url('../photos/campus-entier.jpg')">
-            <img src="assets/photos/campus-entier.jpg" alt="Bâtiments et pelouse du campus" width="810" height="1080" loading="lazy" decoding="async" draggable="false">
-            <p class="gallery-cap"><span>campus</span>Là où j'étudie</p>
-          </div>
-          <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="4 sur 6" style="--bg:url('../photos/bibliotheque-entiere.jpg')">
-            <img src="assets/photos/bibliotheque-entiere.jpg" alt="Étudiants au travail dans la bibliothèque, devant les rayonnages" width="720" height="1280" loading="lazy" decoding="async" draggable="false">
-            <p class="gallery-cap"><span>bibliothèque</span>Là où j'apprends</p>
-          </div>
-          <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="5 sur 6" style="--bg:url('../photos/passions-entier.jpg')">
-            <img src="assets/photos/passions-entier.jpg" alt="Pharel en maillot de football, manette à la main" width="810" height="1080" loading="lazy" decoding="async" draggable="false">
-            <p class="gallery-cap"><span>passions</span>Football &amp; gaming</p>
-          </div>
-          <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="6 sur 6" style="--bg:url('../photos/selfie.jpg')">
-            <img src="assets/photos/selfie.jpg" alt="Pharel Fofe en tenue de travail" width="720" height="1280" loading="lazy" decoding="async" draggable="false">
-            <p class="gallery-cap"><span>quotidien</span>En tenue d'atelier</p>
-          </div>
-        </div>
-        <div class="gallery-ui">
-          <button type="button" id="gallery-prev" aria-label="Photo précédente"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg></button>
-          <div class="gallery-dots" id="gallery-dots"></div>
-          <button type="button" id="gallery-next" aria-label="Photo suivante"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></button>
-        </div>
-      </figure>
-
-      <article class="card mini reveal">
-        <span class="mini-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
-        <p class="mini-label">Localisation</p>
-        <p class="mini-value">Douala, Cameroun</p>
-      </article>
-
-      <article class="card mini reveal">
-        <span class="mini-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5-9-5z"/><path d="M7 11.500V16c0 1.200 2.200 2.500 5 2.500s5-1.300 5-2.500v-4.500"/></svg></span>
-        <p class="mini-label">Formation</p>
-        <p class="mini-value">Licence Génie Informatique<small>IUT de Douala · en cours</small></p>
-      </article>
-
-      <article class="card mini reveal">
-        <span class="mini-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.800 3 2.800 15 0 18M12 3c-2.800 3-2.800 15 0 18"/></svg></span>
-        <p class="mini-label">Langues</p>
-        <p class="mini-value">Français · Anglais</p>
-      </article>
-
-      <article class="card mini mini-accent reveal">
-        <span class="status-dot" aria-hidden="true"></span>
-        <p class="mini-label">Disponibilité</p>
-        <p class="mini-value">Ouvert aux collaborations</p>
-      </article>
-
-
-
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ EXPERTISE ═══════════ -->
-<section class="section section-tint" id="expertise">
-  <div class="container">
-    <header class="section-head split reveal">
-      <div>
-        <p class="eyebrow"><span>02</span> Expertise &amp; compétences</p>
-        <h2>Un socle web solide,<br>ouvert sur l'IA et la sécurité.</h2>
-      </div>
-      <p class="section-lead">Les technologies que j'utilise dans mes projets, et les domaines dans lesquels je me forme activement.</p>
-    </header>
-
-    <div class="bento skills-bento" data-stagger>
-
-      <article class="card skill skill-web reveal">
-        <div class="skill-top">
-          <h3>Développement web</h3>
-          <span class="level">Pratique régulière</span>
-        </div>
-        <p>Interfaces responsives et applications web complètes, de la maquette Figma à l'intégration.</p>
-        <ul class="tech-tiles" aria-label="Technologies web">
-          <li><img src="html5.svg" alt="" width="26" height="26" loading="lazy"><span>HTML</span></li>
-          <li><img src="css3.svg" alt="" width="26" height="26" loading="lazy"><span>CSS</span></li>
-          <li><img src="javascript.svg" alt="" width="26" height="26" loading="lazy"><span>JavaScript</span></li>
-          <li><img src="reactjs.svg" alt="" width="26" height="26" loading="lazy"><span>React</span></li>
-          <li><img src="figma.svg" alt="" width="26" height="26" loading="lazy"><span>Figma</span></li>
-        </ul>
-        <ul class="chips"><li>Tailwind CSS</li><li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>Responsive design</li></ul>
-      </article>
-
-      <article class="card skill skill-python reveal">
-        <div class="skill-top">
-          <h3>Python &amp; programmation</h3>
-          <span class="level">Pratique régulière</span>
-        </div>
-        <p>Scripts de résolution de problèmes et petits back-ends avec Flask.</p>
-        <div class="snippet" aria-hidden="true">
-          <div class="snippet-bar"><img src="python.svg" alt="" width="14" height="14" loading="lazy"> resoudre.py</div>
-          <pre><code data-lang="py">def resoudre(probleme):
-    etapes = decomposer(probleme)
-    return [executer(e) for e in etapes]</code></pre>
-        </div>
-      </article>
-
-      <article class="card skill reveal">
-        <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.500"/><circle cx="6" cy="18" r="2.500"/><circle cx="18" cy="9" r="2.500"/><path d="M6 8.500v7M18 11.500c0 3-6 2.500-12 4"/></svg></span>
-        <div class="skill-top">
-          <h3>Génie logiciel</h3>
-        </div>
-        <p>Rédaction de cahiers des charges, programmation orientée objet et gestion de versions.</p>
-        <ul class="chips"><li>Git &amp; GitHub</li><li>POO</li><li>Gestion de projet</li></ul>
-      </article>
-
-      <article class="card skill reveal">
-        <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.700 3.100 3 7 3s7-1.300 7-3V6M5 12v6c0 1.700 3.100 3 7 3s7-1.300 7-3v-6"/></svg></span>
-        <div class="skill-top">
-          <h3>Bases de données</h3>
-        </div>
-        <p>Modélisation et stockage des données pour des applications web.</p>
-        <ul class="chips"><li class="with-icon"><img src="supabase.svg" alt="" width="14" height="14" loading="lazy">Supabase</li><li>SQL</li><li>SQLite</li></ul>
-      </article>
-
-      <article class="card skill reveal">
-        <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.800 4.700L18.500 9.500l-4.700 1.800L12 16l-1.800-4.700L5.500 9.500l4.700-1.800L12 3z"/><path d="M18.500 15.500l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2z"/></svg></span>
-        <div class="skill-top">
-          <h3>Intelligence artificielle</h3>
-          <span class="level level-learning">En exploration</span>
-        </div>
-        <p>Initiation aux concepts de l'IA et intégration d'outils d'IA dans ma façon de développer.</p>
-      </article>
-
-      <article class="card skill skill-wide reveal">
-        <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5.500c0 4.300-2.900 7.700-7 9.500-4.100-1.800-7-5.200-7-9.500V6l7-3z"/><path d="M9 12l2.200 2.200L15.200 10"/></svg></span>
-        <div class="skill-top">
-          <h3>Cybersécurité</h3>
-          <span class="level level-learning">En apprentissage</span>
-        </div>
-        <p>Bases de la sécurité des réseaux et des systèmes, avec une veille continue sur les menaces informatiques.</p>
-      </article>
-
-      <article class="card skill skill-wide reveal">
-        <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1.200"/><rect x="3" y="16" width="6" height="5" rx="1.200"/><rect x="15" y="16" width="6" height="5" rx="1.200"/><path d="M12 8v4M6 16v-2.500a1.500 1.500 0 0 1 1.500-1.500h9a1.500 1.500 0 0 1 1.500 1.500V16"/></svg></span>
-        <div class="skill-top">
-          <h3>Réseaux</h3>
-        </div>
-        <p>Maintenance de réseaux informatiques et travail en équipe sur des projets réseaux encadrés.</p>
-      </article>
-
-    </div>
-  </div>
-</section>
 
 <!-- ═══════════ PROJETS ═══════════ -->
 <section class="section" id="projets">
   <div class="container">
     <header class="section-head split reveal">
       <div>
-        <p class="eyebrow"><span>03</span> Projets sélectionnés</p>
-        <h2>Des idées devenues<br>des produits concrets.</h2>
+        <p class="eyebrow"><span>01</span> Projets</p>
+        <h2>Mes réalisations,<br>en ligne et utilisées.</h2>
       </div>
-      <a class="link-arrow" href="https://github.com/pharelroby" target="_blank" rel="noopener">
-        Tout voir sur GitHub
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg>
-      </a>
-    </header>
-
-  </div>
-
-  <!-- À COMPLÉTER : ajoutez l'URL de démonstration en ligne de chaque projet
-       en remplaçant <span class="project-soon"> par <a class="project-link" href="…">. -->
-  <div class="slider" id="slider">
-    <div class="slider-track" id="slider-track" tabindex="0" role="group" aria-label="Projets, faites défiler horizontalement">
-      <article class="card project reveal" aria-label="RelBrain AI">
-        <div class="project-preview">
-          <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>relbrain-ai</span></div>
-          <img src="assets/projects/relbrain-ai.jpg?v=2" alt="Page d'accueil de RelBrain AI : transformer ses cours en quiz et flashcards" width="1200" height="750" loading="lazy" decoding="async" draggable="false">
-        </div>
-        <div class="project-body">
-          <div class="project-meta"><span class="project-num">01</span><span>Plateforme d'apprentissage IA</span></div>
-          <h3>RelBrain AI</h3>
-          <p>Transforme n'importe quel cours (PDF, Word, photos de notes) en quiz, flashcards et fiches de révision, pour le Bac, le GCE, les concours et l'université.</p>
-          <ul class="project-features">
-            <li>Quiz et flashcards générés à partir des cours</li>
-            <li>Révisions espacées, XP, classement et communautés</li>
-            <li>Back-end serverless avec authentification et paiements</li>
-          </ul>
-          <ul class="chips"><li>HTML</li><li>Tailwind CSS</li><li>TypeScript</li><li>Supabase</li><li>Vercel</li></ul>
-          <div class="project-links">
-            <a class="project-link" href="https://github.com/pharelroby/RelBrain-AI-3" target="_blank" rel="noopener">Code source <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
-            <span class="project-soon">Démo en ligne à venir</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="card project reveal" aria-label="TrackCar Mboko">
-        <div class="project-preview">
-          <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>trackcar</span></div>
-          <img src="assets/projects/trackcar.jpg" alt="Page d'accueil de TrackCar Mboko : suivi de flotte en temps réel" width="1200" height="750" loading="lazy" decoding="async" draggable="false">
-        </div>
-        <div class="project-body">
-          <div class="project-meta"><span class="project-num">02</span><span>SaaS de géolocalisation</span></div>
-          <h3>TrackCar Mboko</h3>
-          <p>Le suivi de flotte en temps réel : chaque véhicule sur une carte en direct, avec l'historique des trajets et des alertes.</p>
-          <ul class="project-features">
-            <li>Carte en direct, historique et exports CSV / PDF</li>
-            <li>Alertes de vitesse, de zone et de perte de signal</li>
-            <li>Espaces client et administrateur, rôles et facturation</li>
-          </ul>
-          <ul class="chips"><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Supabase</li><li>Prisma</li><li>MapLibre</li></ul>
-          <div class="project-links">
-            <span class="project-soon">Démo en ligne à venir</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="card project reveal" aria-label="Eatsafe">
-        <div class="project-preview">
-          <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>eatsafe</span></div>
-          <img src="assets/projects/eatsafe.jpg" alt="Page d'accueil d'Eatsafe : repas camerounais livrés chaque jour à Douala" width="1200" height="750" loading="lazy" decoding="async" draggable="false">
-        </div>
-        <div class="project-body">
-          <div class="project-meta"><span class="project-num">03</span><span>Livraison de repas</span></div>
-          <h3>Eatsafe</h3>
-          <p>Le plat camerounais du jour, livré à Douala : commande en ligne pour les particuliers et abonnements pour les entreprises.</p>
-          <ul class="project-features">
-            <li>Plat du jour, menus et panier de commande</li>
-            <li>Offre d'abonnement dédiée aux entreprises</li>
-            <li>Espace d'administration et serveur Node.js</li>
-          </ul>
-          <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li></ul>
-          <div class="project-links">
-            <span class="project-soon">Démo en ligne à venir</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="card project reveal" aria-label="Solution RH">
-        <div class="project-preview">
-          <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>solution-rh</span></div>
-          <img src="assets/projects/solutionrh.jpg" alt="Page d'accueil de Solution RH, logiciel de gestion des ressources humaines" width="1200" height="750" loading="lazy" decoding="async" draggable="false">
-        </div>
-        <div class="project-body">
-          <div class="project-meta"><span class="project-num">04</span><span>Logiciel RH</span></div>
-          <h3>Solution RH</h3>
-          <p>Une suite RH pour centraliser les données des employés, suivre les présences et gérer les congés.</p>
-          <ul class="project-features">
-            <li>Page d'accueil, connexion et tableau de bord</li>
-            <li>Suivi des présences et des entrées / sorties</li>
-          </ul>
-          <ul class="chips"><li>HTML</li><li>Tailwind CSS</li><li>JavaScript</li></ul>
-          <div class="project-links">
-            <span class="project-soon">Démo en ligne à venir</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="card project reveal" aria-label="PR SHOP">
-        <div class="project-preview">
-          <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>pr-shop</span></div>
-          <img src="assets/projects/prshop.jpg?v=2" alt="Page d'accueil de PR SHOP, boutique d'équipements sportifs" width="1200" height="750" loading="lazy" decoding="async" draggable="false">
-        </div>
-        <div class="project-body">
-          <div class="project-meta"><span class="project-num">05</span><span>E-commerce · projet IUT</span></div>
-          <h3>PR SHOP</h3>
-          <p>La maquette interactive d'une boutique d'équipements sportifs : football, basketball, handball, volleyball et training.</p>
-          <ul class="project-features">
-            <li>Catalogue, fiche produit, panier et paiement</li>
-            <li>Comptes client et espace d'administration</li>
-            <li>Back-end simulé en JavaScript (localStorage)</li>
-          </ul>
-          <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <div class="project-links">
-            <span class="project-soon">Démo en ligne à venir</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="card project reveal" aria-label="AGROBLINK">
-        <div class="project-preview">
-          <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>agroblink</span></div>
-          <img src="assets/projects/agroblink.jpg" alt="Page d'accueil d'AGROBLINK, restauration à base d'escargot" width="1200" height="750" loading="lazy" decoding="async" draggable="false">
-        </div>
-        <div class="project-body">
-          <div class="project-meta"><span class="project-num">06</span><span>Site vitrine & commandes</span></div>
-          <h3>AGROBLINK</h3>
-          <p>Le site d'une entreprise qui cuisine l'escargot autrement : présentation des plats et prise de commande.</p>
-          <ul class="project-features">
-            <li>Catalogue de produits et formulaire de commande</li>
-            <li>Espace d'administration des clients</li>
-          </ul>
-          <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Flask</li><li>SQLite</li></ul>
-          <div class="project-links">
-            <a class="project-link" href="https://github.com/pharelroby/Agroblink" target="_blank" rel="noopener">Code source <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
-            <span class="project-soon">Démo en ligne à venir</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="card project reveal" aria-label="CineRoby">
-        <div class="project-preview">
-          <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>cineroby</span></div>
-          <img src="assets/projects/cineroby.jpg" alt="Interface de CineRoby : choix de la séance et des sièges" width="1200" height="750" loading="lazy" decoding="async" draggable="false">
-        </div>
-        <div class="project-body">
-          <div class="project-meta"><span class="project-num">07</span><span>Maquette interactive</span></div>
-          <h3>CineRoby</h3>
-          <p>Un parcours de réservation de cinéma complet, pensé comme une maquette interactive professionnelle.</p>
-          <ul class="project-features">
-            <li>Films à l'affiche et bandes-annonces</li>
-            <li>Choix de la date, de l'heure et des sièges</li>
-            <li>Confirmation de réservation</li>
-          </ul>
-          <ul class="chips"><li>HTML</li><li>Tailwind CSS</li><li>JavaScript</li></ul>
-          <div class="project-links">
-            <a class="project-link" href="https://github.com/pharelroby/CINEROBY" target="_blank" rel="noopener">Code source <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
-            <span class="project-soon">Démo en ligne à venir</span>
-          </div>
-        </div>
-      </article>
-    </div>
-    <div class="container slider-ui">
-      <div class="slider-count" aria-live="polite"><b id="slider-current">01</b><span>/ 07</span></div>
-      <div class="slider-bar" aria-hidden="true"><i id="slider-fill"></i></div>
-      <div class="slider-nav">
-        <button type="button" id="slider-prev" aria-label="Projet précédent"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg></button>
-        <button type="button" id="slider-next" aria-label="Projet suivant"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ PARCOURS ═══════════ -->
-<section class="section section-tint" id="parcours">
-  <div class="container journey">
-    <header class="section-head journey-head reveal">
-      <p class="eyebrow"><span>04</span> Parcours</p>
-      <h2>Formation<br>&amp; expérience.</h2>
-      <p class="section-lead">Un parcours académique en génie informatique, nourri par des projets concrets et une auto-formation continue.</p>
-      <a href="PharelFOFECV.png" class="btn btn-ghost btn-sm" download>
-        Télécharger mon CV
-        <svg class="btn-arrow down" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg>
-      </a>
-    </header>
-
-    <ol class="timeline" id="timeline">
-      <li class="timeline-track" aria-hidden="true"><i id="timeline-fill"></i></li>
-
-      <li class="timeline-item reveal">
-        <span class="timeline-node" aria-hidden="true"></span>
-        <div class="card timeline-card">
-          <div class="timeline-meta"><time>Oct. 2025 — Aujourd'hui</time><span class="tag">Formation</span></div>
-          <h3>Licence en Génie Informatique</h3>
-          <p class="timeline-place">IUT de Douala · Cameroun · en cours</p>
-        </div>
-      </li>
-
-      <li class="timeline-item reveal">
-        <span class="timeline-node" aria-hidden="true"></span>
-        <div class="card timeline-card">
-          <div class="timeline-meta"><time>Oct. 2025 — Aujourd'hui</time><span class="tag tag-alt">Auto-formation</span></div>
-          <h3>IA, cybersécurité &amp; trading</h3>
-          <p class="timeline-place">Apprentissage autonome</p>
-          <ul>
-            <li>Bases de la cybersécurité : réseaux et sécurité des systèmes</li>
-            <li>Initiation aux concepts de l'intelligence artificielle</li>
-            <li>Veille technologique et initiation aux marchés financiers</li>
-          </ul>
-        </div>
-      </li>
-
-      <li class="timeline-item reveal">
-        <span class="timeline-node" aria-hidden="true"></span>
-        <div class="card timeline-card">
-          <div class="timeline-meta"><time>Juil. 2024 — Aujourd'hui</time><span class="tag tag-alt">Expérience</span></div>
-          <h3>Projets académiques &amp; personnels</h3>
-          <p class="timeline-place">Développement web et programmation</p>
-          <ul>
-            <li>Conception de pages et d'applications web</li>
-            <li>Scripts Python pour la résolution de problèmes</li>
-            <li>Travail en équipe sur des projets informatiques et réseaux</li>
-          </ul>
-        </div>
-      </li>
-
-      <li class="timeline-item reveal">
-        <span class="timeline-node" aria-hidden="true"></span>
-        <div class="card timeline-card">
-          <div class="timeline-meta"><time>Session 2024 / 2025</time><span class="tag">Formation</span></div>
-          <h3>Baccalauréat scientifique, série D</h3>
-          <p class="timeline-place">Lycée de Makèpè · Douala</p>
-        </div>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ═══════════ APPROCHE ═══════════ -->
-<section class="section" id="approche">
-  <div class="container">
-    <header class="section-head split reveal">
-      <div>
-        <p class="eyebrow"><span>05</span> Mon approche</p>
-        <h2>Cinq étapes,<br>du problème à la livraison.</h2>
-      </div>
-      <p class="section-lead">Une méthode simple et lisible, pour que vous sachiez toujours où en est votre projet.</p>
-    </header>
-
-    <div class="sketch reveal">
-      <figure class="sketch-photo" style="--bg:url('../photos/croquis-entier.jpg')">
-        <img src="assets/photos/croquis-entier.jpg" alt="Croquis papier de l'interface CineRoby posé devant l'ordinateur affichant la version développée" width="810" height="1080" loading="lazy" decoding="async">
-      </figure>
-      <div class="sketch-copy">
-        <p class="sketch-tag">croquis.png → Accueil.html</p>
-        <h3>Du croquis au code</h3>
-        <p>Chaque interface commence sur papier. Ici, l'écran de réservation de CineRoby : dessiné à la main, puis développé à l'identique.</p>
-        <a href="#projets" class="link-arrow">Voir le projet <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
-      </div>
-    </div>
-
-    <ol class="steps" id="steps" data-stagger>
-      <li class="steps-line" aria-hidden="true"><i></i></li>
-      <li class="step reveal">
-        <span class="step-num">01</span>
-        <h3>Analyse du problème</h3>
-        <p>Comprendre le besoin, les utilisateurs et les contraintes avant d'écrire une ligne de code.</p>
-        <code>analyser(besoin)</code>
-      </li>
-      <li class="step reveal">
-        <span class="step-num">02</span>
-        <h3>Conception</h3>
-        <p>Structurer la solution : maquettes, parcours utilisateur et architecture technique.</p>
-        <code>concevoir(solution)</code>
-      </li>
-      <li class="step reveal">
-        <span class="step-num">03</span>
-        <h3>Développement</h3>
-        <p>Construire par itérations, avec un code propre, lisible et maintenable.</p>
-        <code>developper(plan)</code>
-      </li>
-      <li class="step reveal">
-        <span class="step-num">04</span>
-        <h3>Tests &amp; optimisation</h3>
-        <p>Vérifier chaque fonctionnalité, corriger, puis améliorer les performances.</p>
-        <code>tester(code)</code>
-      </li>
-      <li class="step reveal">
-        <span class="step-num">05</span>
-        <h3>Livraison</h3>
-        <p>Mettre en ligne, documenter et rester disponible pour les évolutions.</p>
-        <code>livrer(projet)</code>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ═══════════ RESSOURCES & COMMUNAUTÉ ═══════════ -->
-<section class="section section-tint" id="communaute">
-  <div class="container">
-    <header class="section-head split reveal">
-      <div>
-        <p class="eyebrow"><span>06</span> Ressources &amp; communauté</p>
-        <h2>Apprendre le web,<br>ça se partage.</h2>
-      </div>
-      <p class="section-lead">Un manuel gratuit pour bien démarrer, et une chaîne WhatsApp pour continuer à progresser ensemble.</p>
-    </header>
-
-    <div class="bento" data-stagger>
-      <article class="card freebie reveal">
-        <a class="freebie-cover" href="assets/downloads/code-first-manuel-developpeur-web.pdf" download aria-label="Télécharger le manuel CODE FIRST">
-          <img src="assets/photos/code-first.jpg" alt="Couverture du manuel CODE FIRST : HTML, CSS, JavaScript et Git" width="1080" height="602" loading="lazy" decoding="async">
+      <div class="section-aside">
+        <p class="section-lead">Survolez un projet pour l'ouvrir, cliquez pour le découvrir en détail.</p>
+        <a class="link-arrow" href="https://github.com/pharelroby" target="_blank" rel="noopener">
+          Mon GitHub
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg>
         </a>
-        <div class="freebie-body">
-          <ul class="chips"><li class="chip-accent">Gratuit</li><li>PDF</li><li>23 pages</li><li>Débutants</li></ul>
-          <h3>CODE FIRST — Le Manuel Ultime du Développeur Web Moderne</h3>
-          <p>Vous voulez débuter dans le développement web sans savoir par où commencer ? J'ai rassemblé l'essentiel dans un manuel à télécharger librement.</p>
-          <div class="freebie-actions">
-            <a href="assets/downloads/code-first-manuel-developpeur-web.pdf" class="btn btn-primary" download>Télécharger gratuitement <svg class="btn-arrow down" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a>
-            <span class="freebie-note">Sans inscription · 0,7 Mo</span>
-          </div>
-        </div>
+      </div>
+    </header>
+
+    <!-- Les panneaux sont générés à partir des données de assets/js/projects.js -->
+    <div class="acc reveal" id="acc" role="list"></div>
+    <div class="acc-ui">
+      <div class="acc-progress" aria-hidden="true"><i id="acc-progress"></i></div>
+      <p class="acc-count" aria-live="polite"><b id="acc-current">01</b> / <span id="acc-total">05</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- Fiche détaillée d'un projet -->
+<dialog class="case" id="case" aria-labelledby="case-title">
+  <div class="case-inner">
+    <div class="case-gallery">
+      <div class="case-stage" id="case-stage"></div>
+      <div class="case-thumbs" id="case-thumbs" role="tablist" aria-label="Images du projet"></div>
+    </div>
+    <div class="case-body">
+      <div class="case-top">
+        <p class="case-meta" id="case-meta"></p>
+        <button type="button" class="case-close" id="case-close" aria-label="Fermer la fiche"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+      </div>
+      <h3 id="case-title"></h3>
+      <p class="case-desc" id="case-desc"></p>
+      <p class="case-label">Ce que fait le projet</p>
+      <ul class="case-features" id="case-features"></ul>
+      <p class="case-label">Technologies</p>
+      <ul class="chips" id="case-stack"></ul>
+      <div class="case-actions" id="case-actions"></div>
+      <div class="case-nav">
+        <button type="button" id="case-prev"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg><span>Précédent</span></button>
+        <button type="button" id="case-next"><span>Suivant</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<!-- ═══════════ TARIFS ═══════════ -->
+<!-- À AJUSTER : les prix ci-dessous sont des tarifs de départ proposés, à modifier selon votre grille. -->
+<section class="section section-tint" id="tarifs">
+  <div class="container">
+    <header class="section-head split reveal">
+      <div>
+        <p class="eyebrow"><span>02</span> Tarifs</p>
+        <h2>Des prix clairs,<br>sans surprise.</h2>
+      </div>
+      <p class="section-lead">Des tarifs de départ pour vous situer. Le prix final dépend de votre projet, et le devis est gratuit.</p>
+    </header>
+
+    <div class="plans reveal">
+      <article class="plan">
+        <p class="plan-tag">01 / être visible</p>
+        <h3>Site vitrine</h3>
+        <p class="plan-for">Présenter votre activité et être trouvé en ligne.</p>
+        <p class="plan-price"><small>à partir de</small><strong data-count="150000">150 000</strong><span>FCFA</span></p>
+        <ul class="plan-list">
+          <li>Jusqu'à 5 pages</li>
+          <li>Adapté au téléphone</li>
+          <li>Bouton WhatsApp et formulaire</li>
+          <li>Mise en ligne incluse</li>
+        </ul>
+        <p class="plan-time">1 à 2 semaines</p>
+        <a href="#contact" class="btn btn-ghost" data-brief="Site vitrine">Demander un devis</a>
       </article>
 
-      <article class="card community reveal">
-        <span class="community-icon"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.700 13.600L3 21l4.600-1.200A9 9 0 1 0 12 3z"/><path d="M9 8.300c-.300 3 2.700 6.300 6.200 6.600l1-1.600-2-1-.800.900c-1-.400-1.900-1.300-2.300-2.300l.900-.800-1-2-2 .200z"/></svg></span>
-        <p class="community-tag">chaîne WhatsApp</p>
-        <h3>Rejoignez ma communauté</h3>
-        <p>Je partage sur ma chaîne mes conseils, mes ressources et les coulisses de mes projets. Abonnez-vous pour ne rien manquer.</p>
-        <ul class="community-list">
-          <li>Conseils pour progresser en développement web</li>
-          <li>Ressources et outils que j'utilise</li>
-          <li>Coulisses de mes projets en cours</li>
+      <article class="plan plan-featured">
+        <p class="plan-tag">02 / vendre en ligne</p>
+        <h3>Boutique &amp; commandes</h3>
+        <p class="plan-for">Vendre vos produits ou recevoir des commandes, jour et nuit.</p>
+        <p class="plan-price"><small>à partir de</small><strong data-count="350000">350 000</strong><span>FCFA</span></p>
+        <ul class="plan-list">
+          <li>Catalogue de produits ou menu</li>
+          <li>Panier et commande en ligne</li>
+          <li>Mobile Money ou commande WhatsApp</li>
+          <li>Espace d'administration</li>
         </ul>
-        <a href="https://whatsapp.com/channel/0029VbDCWUf0rGiMUHGXkL1b" class="btn btn-dark" target="_blank" rel="noopener">Rejoindre la chaîne <svg class="btn-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <p class="plan-time">2 à 4 semaines</p>
+        <a href="#contact" class="btn btn-primary btn-corner" data-brief="E-commerce">Demander un devis</a>
       </article>
+
+      <article class="plan">
+        <p class="plan-tag">03 / sur mesure</p>
+        <h3>Application web</h3>
+        <p class="plan-for">Un outil unique : réservation, vote, gestion, plateforme.</p>
+        <p class="plan-price"><small>à partir de</small><strong data-count="600000">600 000</strong><span>FCFA</span></p>
+        <ul class="plan-list">
+          <li>Comptes utilisateurs</li>
+          <li>Base de données et administration</li>
+          <li>Tableaux de bord</li>
+          <li>Installable sur téléphone</li>
+        </ul>
+        <p class="plan-time">1 à 3 mois</p>
+        <a href="#contact" class="btn btn-ghost" data-brief="Application web / SaaS">Demander un devis</a>
+      </article>
+
+      <div class="plan-row">
+        <div>
+          <p class="plan-tag">04 / après la mise en ligne</p>
+          <p class="plan-row-title">Maintenance &amp; évolutions</p>
+          <p class="plan-for">Mises à jour, hébergement, nouvelles fonctions : on reste ensemble après la livraison.</p>
+        </div>
+        <p class="plan-row-price">Sur devis</p>
+        <a href="#contact" class="btn btn-dark" data-brief="Autre">En parler</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ À PROPOS ═══════════ -->
+<section class="section" id="a-propos">
+  <div class="container about">
+    <figure class="about-photo gallery reveal" id="gallery" aria-roledescription="carrousel" aria-label="Photos de Pharel Fofe">
+      <div class="gallery-track" id="gallery-track">
+        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="1 sur 7" style="--photo:url('../photos/portrait-entier.jpg')">
+          <img src="assets/photos/portrait-entier.jpg" alt="Pharel Fofe, portrait dans un miroir" width="749" height="1080" decoding="async" draggable="false">
+          <p class="gallery-cap"><span>portrait</span>Pharel Fofe Feukeng Tanko</p>
+        </div>
+        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="2 sur 7" style="--photo:url('../photos/croquis-entier.jpg')">
+          <img src="assets/photos/croquis-entier.jpg" alt="Croquis papier d'une interface posé devant l'ordinateur affichant la version développée" width="810" height="1080" loading="lazy" decoding="async" draggable="false">
+          <p class="gallery-cap"><span>méthode</span>Du croquis au code</p>
+        </div>
+        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="3 sur 7" style="--photo:url('../photos/mairie.jpg')">
+          <img src="assets/photos/mairie.jpg" alt="Pharel Fofe en costume, avec trois autres personnes devant la mairie de Douala" width="720" height="1280" loading="lazy" decoding="async" draggable="false">
+          <p class="gallery-cap"><span>mairie de Douala</span>Côté professionnel</p>
+        </div>
+        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="4 sur 7" style="--photo:url('../photos/campus-entier.jpg')">
+          <img src="assets/photos/campus-entier.jpg" alt="Bâtiments et pelouse du campus" width="810" height="1080" loading="lazy" decoding="async" draggable="false">
+          <p class="gallery-cap"><span>campus</span>Là où j'étudie</p>
+        </div>
+        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="5 sur 7" style="--photo:url('../photos/bibliotheque-entiere.jpg')">
+          <img src="assets/photos/bibliotheque-entiere.jpg" alt="Étudiants au travail dans la bibliothèque, devant les rayonnages" width="720" height="1280" loading="lazy" decoding="async" draggable="false">
+          <p class="gallery-cap"><span>bibliothèque</span>Là où j'apprends</p>
+        </div>
+        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="6 sur 7" style="--photo:url('../photos/passions-entier.jpg')">
+          <img src="assets/photos/passions-entier.jpg" alt="Pharel en maillot de football, manette à la main" width="810" height="1080" loading="lazy" decoding="async" draggable="false">
+          <p class="gallery-cap"><span>passions</span>Football &amp; gaming</p>
+        </div>
+        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="7 sur 7" style="--photo:url('../photos/selfie.jpg')">
+          <img src="assets/photos/selfie.jpg" alt="Pharel Fofe en tenue de travail" width="720" height="1280" loading="lazy" decoding="async" draggable="false">
+          <p class="gallery-cap"><span>quotidien</span>En tenue d'atelier</p>
+        </div>
+      </div>
+      <div class="gallery-ui">
+        <button type="button" id="gallery-prev" aria-label="Photo précédente"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg></button>
+        <div class="gallery-dots" id="gallery-dots"></div>
+        <button type="button" id="gallery-next" aria-label="Photo suivante"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></button>
+      </div>
+    </figure>
+
+    <div class="about-body">
+      <header class="reveal">
+        <p class="eyebrow"><span>03</span> À propos</p>
+        <h2>Moi, c'est Pharel.</h2>
+      </header>
+      <p class="about-statement reveal">J'aide les entrepreneurs et les particuliers à <mark>donner vie à leurs idées</mark> numériques.</p>
+      <p class="about-text reveal">Étudiant en génie informatique à l'IUT de Douala, je crée des sites et des applications depuis 2024. Mon objectif : un résultat beau, simple à utiliser, et qui sert vraiment vos clients.</p>
+
+      <ul class="hl-grid reveal" id="hl-grid" aria-label="Ce que je sais faire">
+        <li class="hl-glow" aria-hidden="true"></li>
+        <li><img src="html5.svg" alt="" width="20" height="20"><b>Sites web</b><span>Rapides, adaptés au téléphone</span></li>
+        <li><img src="reactjs.svg" alt="" width="20" height="20"><b>Applications</b><span>React, Next.js, TypeScript</span></li>
+        <li><img src="supabase.svg" alt="" width="20" height="20"><b>Bases de données</b><span>Supabase, PostgreSQL, SQL</span></li>
+        <li><img src="figma.svg" alt="" width="20" height="20"><b>Design</b><span>Maquettes Figma sur mesure</span></li>
+        <li><img src="python.svg" alt="" width="20" height="20"><b>Automatisation</b><span>Scripts Python</span></li>
+        <li><span class="hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.800 4.700L18.500 9.500l-4.700 1.800L12 16l-1.800-4.700L5.500 9.500l4.700-1.800L12 3z"/></svg></span><b>IA intégrée</b><span>Fonctions intelligentes</span></li>
+        <li><span class="hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5.500c0 4.300-2.900 7.700-7 9.500-4.100-1.800-7-5.200-7-9.500V6l7-3z"/><path d="M9 12l2.200 2.200L15.200 10"/></svg></span><b>Sécurité</b><span>Données protégées</span></li>
+        <li><span class="hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="2.500" width="14" height="19" rx="2.500"/><path d="M10 18.500h4"/></svg></span><b>Installable</b><span>Comme une appli (PWA)</span></li>
+      </ul>
+
+      <div class="about-foot reveal">
+        <ul class="about-facts">
+          <li><b>Douala</b> Cameroun</li>
+          <li><b>IUT</b> Génie informatique</li>
+          <li><b>FR · EN</b> Langues</li>
+        </ul>
+        <a href="PharelFOFECV.png" class="btn btn-ghost btn-sm" download>
+          Télécharger mon CV
+          <svg class="btn-arrow down" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ RESSOURCES ═══════════ -->
+<section class="section section-tint section-tight" id="ressources">
+  <div class="container">
+    <div class="res reveal">
+      <a class="res-cover" href="assets/downloads/code-first-manuel-developpeur-web.pdf" download aria-label="Télécharger le manuel CODE FIRST">
+        <img src="assets/photos/code-first.jpg" alt="Couverture du manuel CODE FIRST : HTML, CSS, JavaScript et Git" width="1080" height="602" loading="lazy" decoding="async">
+      </a>
+      <div class="res-body">
+        <p class="eyebrow"><span>04</span> Ressources gratuites</p>
+        <h2>Apprendre le web,<br>gratuitement.</h2>
+        <p class="res-text">Vous voulez apprendre à créer des sites ? Tout l'essentiel pour bien commencer, dans mon manuel <strong>CODE FIRST</strong>.</p>
+        <ul class="chips"><li class="chip-accent">Gratuit</li><li>PDF · 23 pages</li><li>Sans inscription</li></ul>
+        <a href="assets/downloads/code-first-manuel-developpeur-web.pdf" class="btn btn-primary btn-corner" download>Télécharger le manuel <svg class="btn-arrow down" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a>
+      </div>
+      <aside class="res-wa">
+        <span class="community-icon"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.700 13.600L3 21l4.600-1.200A9 9 0 1 0 12 3z"/><path d="M9 8.300c-.300 3 2.700 6.300 6.200 6.600l1-1.600-2-1-.800.900c-1-.400-1.900-1.300-2.300-2.300l.900-.800-1-2-2 .200z"/></svg></span>
+        <p class="res-wa-title">Ma chaîne WhatsApp</p>
+        <p class="res-wa-text">Conseils, ressources et coulisses de mes projets, sur votre téléphone.</p>
+        <a href="https://whatsapp.com/channel/0029VbDCWUf0rGiMUHGXkL1b" class="btn btn-dark btn-sm" target="_blank" rel="noopener">Rejoindre la chaîne</a>
+      </aside>
     </div>
   </div>
 </section>
 
 <!-- ═══════════ CONTACT ═══════════ -->
-<section class="section section-contact" id="contact">
+<section class="section" id="contact">
   <div class="container">
     <div class="contact-card reveal">
       <div class="contact-glow" aria-hidden="true"></div>
 
       <div class="contact-intro">
-        <p class="eyebrow"><span>07</span> Contact</p>
-        <h2>Un projet en tête&nbsp;?<br>Parlons-en.</h2>
-        <p class="section-lead">Vous souhaitez collaborer ou me confier un projet&nbsp;? Envoyez-moi un message, je serai ravi d'échanger avec vous.</p>
+        <p class="eyebrow"><span>05</span> Contact</p>
+        <h2>Parlons de<br>votre projet.</h2>
+        <p class="section-lead">Dites-moi ce que vous voulez créer. Je vous réponds avec une proposition et un devis gratuit.</p>
 
         <div class="contact-mail">
           <a href="mailto:fofepharel@gmail.com" id="contact-email">fofepharel@gmail.com</a>
@@ -755,12 +444,12 @@
           </li>
         </ul>
 
-        <ul class="contact-socials" aria-label="Plateformes professionnelles">
+        <ul class="contact-socials" aria-label="Réseaux">
           <li><a href="https://www.linkedin.com/in/pharel-fofe" target="_blank" rel="noopener"><img src="linkedin.svg" alt="" width="16" height="16" loading="lazy">LinkedIn</a></li>
           <li><a href="https://github.com/pharelroby" target="_blank" rel="noopener"><img class="icon-invert" src="github-light.svg" alt="" width="16" height="16" loading="lazy">GitHub</a></li>
           <li><a href="https://www.instagram.com/pharelroby" target="_blank" rel="noopener"><img src="instagram.svg" alt="" width="16" height="16" loading="lazy">Instagram</a></li>
           <li><a href="https://www.tiktok.com/@pharelroby" target="_blank" rel="noopener"><img class="icon-invert" src="tiktok-light.svg" alt="" width="16" height="16" loading="lazy">TikTok</a></li>
-          <li><a href="https://whatsapp.com/channel/0029VbDCWUf0rGiMUHGXkL1b" target="_blank" rel="noopener"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.700 13.600L3 21l4.600-1.200A9 9 0 1 0 12 3z"/><path d="M9 8.300c-.300 3 2.700 6.300 6.200 6.600l1-1.600-2-1-.800.900c-1-.400-1.900-1.300-2.300-2.300l.900-.800-1-2-2 .200z"/></svg>Chaîne WhatsApp</a></li>
+          <li><a href="https://whatsapp.com/channel/0029VbDCWUf0rGiMUHGXkL1b" target="_blank" rel="noopener"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.700 13.600L3 21l4.600-1.200A9 9 0 1 0 12 3z"/><path d="M9 8.300c-.300 3 2.700 6.300 6.200 6.600l1-1.600-2-1-.800.900c-1-.400-1.900-1.300-2.300-2.300l.900-.800-1-2-2 .200z"/></svg>WhatsApp</a></li>
         </ul>
       </div>
 
@@ -781,7 +470,7 @@
             <button type="button" data-brief="Site vitrine">Site vitrine</button>
             <button type="button" data-brief="E-commerce">E-commerce</button>
             <button type="button" data-brief="Application web / SaaS">Application web</button>
-            <button type="button" data-brief="Collaboration">Collaboration</button>
+            <button type="button" data-brief="Autre">Autre</button>
           </div>
         </fieldset>
         <label class="field">
@@ -790,10 +479,10 @@
         </label>
         <label class="field">
           <span>Message</span>
-          <textarea name="message" rows="5" placeholder="Décrivez votre projet en quelques lignes" required></textarea>
+          <textarea name="message" rows="4" placeholder="Votre idée en quelques lignes : activité, objectif, délai souhaité…" required></textarea>
         </label>
-        <button type="submit" class="btn btn-primary btn-block">
-          Envoyer le message
+        <button type="submit" class="btn btn-primary btn-block btn-corner">
+          Recevoir mon devis gratuit
           <svg class="btn-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
         <p class="form-note" id="form-note" role="status">Le message s'ouvre dans votre application de messagerie.</p>
@@ -809,17 +498,21 @@
 </a>
 
 <footer class="footer">
-  <div class="container footer-inner">
-    <p>© 2026 Pharel Fofe. Tous droits réservés.</p>
-    <p class="footer-mono">conçu &amp; développé à Douala</p>
-    <a href="#accueil" class="link-arrow">
-      Haut de page
-      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4"/></svg>
-    </a>
+  <div class="container">
+    <p class="footer-mark" data-tech-text data-tech-intro="view" aria-label="pharelroby">pharelroby</p>
+    <div class="footer-inner">
+      <p>© 2026 Pharel Fofe. Tous droits réservés.</p>
+      <p class="footer-mono">conçu &amp; développé à Douala</p>
+      <a href="#accueil" class="link-arrow">
+        Haut de page
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4"/></svg>
+      </a>
+    </div>
   </div>
 </footer>
 
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/effects.js" defer></script>
+<script src="assets/js/projects.js" defer></script>
 </body>
 </html>

@@ -84,7 +84,7 @@ export default developpeur;`,
     approche: {
       lang: 'Python',
       cmd: 'python approche.py',
-      result: '<span class="ok">✓</span> 5 étapes exécutées · <a href="#approche">voir la méthode →</a>',
+      result: '<span class="ok">✓</span> 5 étapes · <a href="#tarifs">voir les tarifs →</a>',
       code: `# approche.py
 def livrer(projet):
     besoin = analyser(projet)
@@ -213,13 +213,6 @@ def livrer(projet):
     }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
     reveals.forEach((el) => io.observe(el));
 
-    const steps = $('#steps');
-    if (steps) {
-      const stepsIo = new IntersectionObserver(([entry]) => {
-        if (entry.isIntersecting) { steps.classList.add('is-inview'); stepsIo.disconnect(); }
-      }, { threshold: 0.3 });
-      stepsIo.observe(steps);
-    }
   } else {
     reveals.forEach((el) => el.classList.add('is-visible'));
   }
@@ -257,10 +250,8 @@ def livrer(projet):
     setActive(activeId ? linkFor(activeId) : null);
   }
 
-  /* ─────────── Scroll : progression, nav, timeline ─────────── */
+  /* ─────────── Scroll : progression et navigation ─────────── */
   const progress = $('.scroll-progress span');
-  const timeline = $('#timeline');
-  const timelineFill = $('#timeline-fill');
   let ticking = false;
 
   function onScroll() {
@@ -271,11 +262,6 @@ def livrer(projet):
     nav.classList.toggle('is-scrolled', y > 12);
     updateActive();
 
-    if (timeline && timelineFill) {
-      const r = timeline.getBoundingClientRect();
-      const p = (window.innerHeight * 0.62 - r.top) / r.height;
-      timelineFill.style.transform = `scaleY(${Math.max(0, Math.min(1, p))})`;
-    }
   }
   const requestScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } };
   window.addEventListener('scroll', requestScroll, { passive: true });
