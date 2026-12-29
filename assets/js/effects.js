@@ -359,11 +359,11 @@
         const a = nodes[i];
         for (let j = i + 1; j < nodes.length; j++) {
           const b = nodes[j], dx = a.x - b.x, dy = a.y - b.y, d2 = dx * dx + dy * dy;
-          if (d2 < LINK * LINK) { ctx.strokeStyle = `rgba(29,77,255,${(1 - Math.sqrt(d2) / LINK) * .2})`; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+          if (d2 < LINK * LINK) { ctx.strokeStyle = `rgba(29, 77, 255,${(1 - Math.sqrt(d2) / LINK) * .2})`; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
         }
         const md = Math.hypot(a.x - mouse.x, a.y - mouse.y);
-        if (md < 190) { ctx.strokeStyle = `rgba(29,77,255,${(1 - md / 190) * .42})`; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke(); }
-        ctx.fillStyle = 'rgba(29,77,255,.5)'; ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2); ctx.fill();
+        if (md < 190) { ctx.strokeStyle = `rgba(29, 77, 255,${(1 - md / 190) * .42})`; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke(); }
+        ctx.fillStyle = 'rgba(29, 77, 255,.5)'; ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2); ctx.fill();
       }
       if (running) raf = requestAnimationFrame(draw);
     }
@@ -380,7 +380,7 @@
   /* ═════════════ RIDEAU ENTRE LES SECTIONS ═════════════ */
   const curtain = $('#curtain');
   const curtainLabel = $('#curtain-label');
-  const LABELS = { accueil: 'accueil', projets: 'projets', tarifs: 'tarifs', 'a-propos': 'a-propos', ressources: 'ressources', contact: 'contact' };
+  const LABELS = { accueil: 'accueil', projets: 'projets', formules: 'formules', 'a-propos': 'a-propos', certification: 'parcours', ressources: 'ressources', contact: 'contact' };
   let sliding = false;
   function goTo(id) {
     const target = document.getElementById(id);
@@ -415,7 +415,7 @@
 
   /* ═════════════ BOUTONS MAGNÉTIQUES ═════════════ */
   if (finePointer && !reduceMotion) {
-    $$('.hero-actions .btn, .nav-cta').forEach((btn) => {
+    $$('.hero-actions .btn, .nav-cta, .lead-send .btn').forEach((btn) => {
       btn.addEventListener('pointermove', (e) => {
         const r = btn.getBoundingClientRect();
         btn.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .2}px, ${(e.clientY - r.top - r.height / 2) * .28}px)`;
@@ -445,7 +445,11 @@
       dots.forEach((d, i) => { d.classList.remove('is-active'); d.classList.toggle('is-done', i < index); });
       void dotsWrap.offsetWidth;
       dots[index].classList.add('is-active');
-      slides.forEach((s, i) => s.setAttribute('aria-hidden', String(i !== index)));
+      slides.forEach((s, i) => {
+        s.setAttribute('aria-hidden', String(i !== index));
+        const v = s.querySelector('video');
+        if (v) { if (i === index && !reduceMotion) { v.preload = 'auto'; v.play().catch(() => {}); } else v.pause(); }
+      });
     }
     function schedule() {
       clearTimeout(timer);
@@ -467,19 +471,33 @@
     render(); schedule();
   }
 
-  /* ═════════════ CONTACT : TYPE DE PROJET + BOUTON FLOTTANT ═════════════ */
-  const chips = $('#brief-chips');
-  const subject = $('#contact-form input[name="subject"]');
-  if (chips && subject) {
-    chips.addEventListener('click', (e) => {
-      const btn = e.target.closest('button[data-brief]');
-      if (!btn) return;
-      const on = btn.classList.contains('is-active');
-      $$('button', chips).forEach((b) => { b.classList.remove('is-active'); b.setAttribute('aria-pressed', 'false'); });
-      if (!on) { btn.classList.add('is-active'); btn.setAttribute('aria-pressed', 'true'); subject.value = `Projet : ${btn.dataset.brief}`; }
-      else subject.value = '';
+  /* ═════════════ CARTES EN 3D + REFLET HOLOGRAPHIQUE ═════════════ */
+  if (finePointer && !reduceMotion) {
+    $$('[data-tilt3d]').forEach((el) => {
+      const strong = el.dataset.tilt3d === 'strong';
+      const max = strong ? 16 : 7;
+      let rq = 0;
+      el.addEventListener('pointermove', (ev) => {
+        if (rq) return;
+        rq = requestAnimationFrame(() => {
+          rq = 0;
+          const r = el.getBoundingClientRect();
+          const x = (ev.clientX - r.left) / r.width, y = (ev.clientY - r.top) / r.height;
+          el.style.setProperty('--tx', `${(y - .5) * -max}deg`);
+          el.style.setProperty('--ty', `${(x - .5) * max}deg`);
+          el.style.setProperty('--gx', `${x * 100}%`);
+          el.style.setProperty('--gy', `${y * 100}%`);
+          el.classList.add('is-tilting');
+        });
+      });
+      el.addEventListener('pointerleave', () => {
+        el.style.setProperty('--tx', '0deg'); el.style.setProperty('--ty', '0deg');
+        el.classList.remove('is-tilting');
+      });
     });
   }
+
+  /* ═════════════ BOUTON FLOTTANT ═════════════ */
   const fab = $('#fab');
   const contactSection = $('#contact');
   if (fab) {

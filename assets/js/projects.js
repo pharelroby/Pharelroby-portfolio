@@ -230,16 +230,11 @@
     fromHash();
   }
 
-  /* ─────────── « Je veux le même » / « Demander un devis » ─────────── */
+  /* ─────────── « Je veux le même » / « Choisir cette formule » ─────────── */
   document.addEventListener('click', (e) => {
     const a = e.target.closest('[data-brief]');
-    if (!a || a.closest('#brief-chips')) return;
-    const subject = $('#contact-form input[name="subject"]');
-    const message = $('#contact-form textarea[name="message"]');
-    const { brief, same } = a.dataset;
-    if (subject) subject.value = same ? `Je veux un projet comme ${same}` : `Devis : ${brief}`;
-    if (message && !message.value.trim() && same) message.value = `Bonjour Pharel, j'ai vu le projet ${same} sur votre portfolio et je voudrais quelque chose de similaire pour mon activité.`;
-    $$('#brief-chips button').forEach((b) => { const on = b.dataset.brief === brief; b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', String(on)); });
+    if (!a) return;
+    if (window.__lead) window.__lead.preset({ brief: a.dataset.brief, same: a.dataset.same });
     if (window.__closeCase && a.closest('#case')) {
       e.preventDefault();
       window.__closeCase();

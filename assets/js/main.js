@@ -61,10 +61,11 @@
       code: `// pharel.ts
 const developpeur = {
   nom: "Pharel Fofe",
-  role: "Développeur Full Stack",
+  role: "Développeur web & prompt engineer",
+  club: "Président · club tech AE/IUT",
   base: "Douala, Cameroun",
   stack: ["JavaScript", "React", "Python"],
-  interets: ["IA", "Cybersécurité", "Trading"],
+  certif: "Claude Code in Action",
   disponible: true,
 };
 
@@ -73,18 +74,19 @@ export default developpeur;`,
     stack: {
       lang: 'JSON',
       cmd: 'cat stack.json | wc -l',
-      result: '<span class="ok">✓</span> 4 domaines · <a href="#expertise">voir l\'expertise →</a>',
+      result: '<span class="ok">✓</span> 5 domaines · <a href="#a-propos">voir mes compétences →</a>',
       code: `{
   "frontend": ["HTML", "CSS", "JavaScript", "React"],
-  "backend": ["Python", "Flask"],
-  "donnees": ["Supabase", "SQLite"],
+  "backend": ["Node.js", "Python"],
+  "donnees": ["Supabase", "PostgreSQL"],
+  "ia": ["Prompt engineering"],
   "design": ["Figma"]
 }`,
     },
     approche: {
       lang: 'Python',
       cmd: 'python approche.py',
-      result: '<span class="ok">✓</span> 5 étapes · <a href="#tarifs">voir les tarifs →</a>',
+      result: '<span class="ok">✓</span> 5 étapes · <a href="#formules">voir les formules →</a>',
       code: `# approche.py
 def livrer(projet):
     besoin = analyser(projet)
@@ -315,36 +317,4 @@ def livrer(projet):
     });
   }
 
-  /* ─────────── Contact : formulaire → messagerie ─────────── */
-  const form = $('#contact-form');
-  if (form) {
-    const note = $('#form-note');
-    const defaultNote = note.textContent;
-    form.addEventListener('input', (e) => {
-      const field = e.target.closest('.field');
-      if (field) field.classList.remove('is-invalid');
-    });
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      let firstInvalid = null;
-      $$('input, textarea', form).forEach((input) => {
-        const ok = input.checkValidity();
-        input.closest('.field').classList.toggle('is-invalid', !ok);
-        if (!ok && !firstInvalid) firstInvalid = input;
-      });
-      if (firstInvalid) {
-        note.textContent = 'Merci de compléter les champs indiqués.';
-        note.className = 'form-note is-error';
-        firstInvalid.focus();
-        return;
-      }
-      const data = new FormData(form);
-      const subject = data.get('subject').trim() || `Message de ${data.get('name').trim()}`;
-      const body = `${data.get('message').trim()}\n\n— ${data.get('name').trim()}\n${data.get('email').trim()}`;
-      window.location.href = `mailto:fofepharel@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      note.textContent = 'Votre messagerie s\'ouvre avec le message prêt à être envoyé.';
-      note.className = 'form-note is-ok';
-      setTimeout(() => { note.textContent = defaultNote; note.className = 'form-note'; }, 6000);
-    });
-  }
 })();

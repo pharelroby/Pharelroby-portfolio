@@ -4,15 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pharel Fofe — Développeur web à Douala</title>
-<meta name="description" content="Pharel Fofe, développeur web à Douala. J'aide les entrepreneurs et les particuliers à donner vie à leurs idées numériques : sites, boutiques en ligne et applications.">
+<meta name="description" content="Pharel Fofe, développeur web et prompt engineer à Douala. J'aide les entrepreneurs et les particuliers à donner vie à leurs idées numériques : sites, boutiques en ligne et applications.">
 <meta name="author" content="Pharel Fofe">
 <meta name="theme-color" content="#F7F6F2">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Pharel Fofe — Développeur web à Douala">
 <meta property="og:description" content="J'aide les entrepreneurs et les particuliers à donner vie à leurs idées numériques.">
-<meta property="og:image" content="assets/portrait.jpg">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="assets/photos/portrait-pull.webp">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231D4DFF'/%3E%3Cpath d='M23 46V18h12a9 9 0 0 1 0 18H23' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,10 +24,13 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Pharel Fofe",
-  "jobTitle": "Développeur web",
+  "jobTitle": "Développeur web et prompt engineer",
   "email": "mailto:fofepharel@gmail.com",
+  "image": "assets/photos/portrait-pull.webp",
   "address": { "@type": "PostalAddress", "addressLocality": "Douala", "addressCountry": "CM" },
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "IUT de Douala" },
+  "memberOf": { "@type": "Organization", "name": "Association des étudiants de l'IUT de Douala (AE/IUT)", "description": "Président du club technologique" },
+  "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "Claude Code in Action", "recognizedBy": { "@type": "Organization", "name": "Claude Academy" }, "url": "https://academy.claude.com/verify/921b37d6a7e7847bdce77daa5f3c99e4" },
   "sameAs": [
     "https://www.linkedin.com/in/pharel-fofe",
     "https://github.com/pharelroby",
@@ -55,12 +58,12 @@
     <nav class="nav-links" aria-label="Navigation principale">
       <span class="nav-indicator" aria-hidden="true"></span>
       <a href="#projets" data-nav>Projets</a>
-      <a href="#tarifs" data-nav>Tarifs</a>
+      <a href="#formules" data-nav>Formules</a>
       <a href="#a-propos" data-nav>À propos</a>
       <a href="#ressources" data-nav>Ressources</a>
     </nav>
 
-    <a href="#contact" class="btn btn-dark btn-sm nav-cta">Demander un devis</a>
+    <a href="#contact" class="btn btn-dark btn-sm nav-cta">Démarrer un projet</a>
 
     <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu">
       <span></span><span></span>
@@ -70,12 +73,12 @@
   <div class="mobile-menu" id="mobile-menu" hidden>
     <nav aria-label="Navigation mobile">
       <a href="#projets"><span>01</span>Projets</a>
-      <a href="#tarifs"><span>02</span>Tarifs</a>
+      <a href="#formules"><span>02</span>Formules</a>
       <a href="#a-propos"><span>03</span>À propos</a>
       <a href="#ressources"><span>04</span>Ressources</a>
       <a href="#contact"><span>05</span>Contact</a>
     </nav>
-    <a href="#contact" class="btn btn-primary">Demander un devis</a>
+    <a href="#contact" class="btn btn-primary">Démarrer un projet</a>
   </div>
 </header>
 
@@ -106,15 +109,15 @@
       </p>
 
       <p class="hero-lead hero-anim" style="--i:5">
-        Je suis <strong>Pharel Fofe</strong>, développeur web à Douala. De l'idée à la mise en ligne, je m'occupe de tout.
+        Je suis <strong>Pharel Fofe</strong>, développeur web et prompt engineer à Douala, président du club technologique de l'AE/IUT. De l'idée à la mise en ligne, je m'occupe de tout.
       </p>
 
       <div class="hero-actions hero-anim" style="--i:6">
-        <a href="#projets" class="btn btn-primary btn-corner">
-          Voir mes réalisations
+        <a href="#contact" class="btn btn-primary btn-corner">
+          Démarrer mon projet
           <svg class="btn-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </a>
-        <a href="#tarifs" class="btn btn-ghost">Voir les tarifs</a>
+        <a href="#projets" class="btn btn-ghost">Voir mes réalisations</a>
       </div>
 
       <dl class="stats hero-anim" style="--i:7">
@@ -122,6 +125,11 @@
         <div><dt>déjà en ligne</dt><dd><span data-count="4">4</span></dd></div>
         <div><dt>ans de pratique</dt><dd><span data-count="2">2</span>+</dd></div>
       </dl>
+
+      <div class="hero-chips hero-anim" style="--i:8">
+        <a href="#certification" class="hero-chip"><img src="assets/photos/logo-ae-iut.webp" alt="" width="1024" height="1024">Président · <b>Club tech AE/IUT</b></a>
+        <a href="#certification" class="hero-chip"><img src="assets/photos/badge-claude-code.jpg" alt="" width="1000" height="682">Certifié <b>Claude Code</b></a>
+      </div>
     </div>
 
     <!-- Fenêtre d'éditeur interactive -->
@@ -187,6 +195,7 @@
     <li><span class="mk tw">~</span>Tailwind CSS</li>
     <li><img src="figma.svg" alt="" width="20" height="20">Figma</li>
     <li><span class="mk node">JS</span>Node.js</li>
+    <li><span class="mk ai">AI</span>Prompt engineering</li>
   </ul>
 </div>
 
@@ -243,24 +252,24 @@
   </div>
 </dialog>
 
-<!-- ═══════════ TARIFS ═══════════ -->
-<!-- À AJUSTER : les prix ci-dessous sont des tarifs de départ proposés, à modifier selon votre grille. -->
-<section class="section section-tint" id="tarifs">
+<!-- ═══════════ FORMULES ═══════════ -->
+<section class="section section-tint" id="formules">
   <div class="container">
     <header class="section-head split reveal">
       <div>
-        <p class="eyebrow"><span>02</span> Tarifs</p>
-        <h2>Des prix clairs,<br>sans surprise.</h2>
+        <p class="eyebrow"><span>02</span> Formules</p>
+        <h2>Une formule<br>pour chaque projet.</h2>
       </div>
-      <p class="section-lead">Des tarifs de départ pour vous situer. Le prix final dépend de votre projet, et le devis est gratuit.</p>
+      <p class="section-lead">Chaque projet est unique : on fixe le prix ensemble, selon vos besoins et votre budget.</p>
     </header>
 
     <div class="plans reveal">
-      <article class="plan">
+      <article class="plan" data-tilt3d>
+        <span class="plan-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2.500"/><path d="M3 8.500h18M8 21h8"/></svg></span>
         <p class="plan-tag">01 / être visible</p>
         <h3>Site vitrine</h3>
         <p class="plan-for">Présenter votre activité et être trouvé en ligne.</p>
-        <p class="plan-price"><small>à partir de</small><strong data-count="150000">150 000</strong><span>FCFA</span></p>
+        <p class="plan-ideal"><span>Idéal pour</span>artisans, restaurants, cabinets, associations</p>
         <ul class="plan-list">
           <li>Jusqu'à 5 pages</li>
           <li>Adapté au téléphone</li>
@@ -268,14 +277,16 @@
           <li>Mise en ligne incluse</li>
         </ul>
         <p class="plan-time">1 à 2 semaines</p>
-        <a href="#contact" class="btn btn-ghost" data-brief="Site vitrine">Demander un devis</a>
+        <a href="#contact" class="btn btn-ghost" data-brief="Site vitrine">Choisir cette formule</a>
       </article>
 
-      <article class="plan plan-featured">
+      <article class="plan plan-featured" data-tilt3d>
+        <span class="plan-badge">Le plus complet pour vendre</span>
+        <span class="plan-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 7h14l-1.500 9.500a2 2 0 0 1-2 1.500h-7a2 2 0 0 1-2-1.500L5 7z"/><path d="M9 7V5.500a3 3 0 0 1 6 0V7"/></svg></span>
         <p class="plan-tag">02 / vendre en ligne</p>
         <h3>Boutique &amp; commandes</h3>
         <p class="plan-for">Vendre vos produits ou recevoir des commandes, jour et nuit.</p>
-        <p class="plan-price"><small>à partir de</small><strong data-count="350000">350 000</strong><span>FCFA</span></p>
+        <p class="plan-ideal"><span>Idéal pour</span>boutiques, traiteurs, livraison, créateurs</p>
         <ul class="plan-list">
           <li>Catalogue de produits ou menu</li>
           <li>Panier et commande en ligne</li>
@@ -283,14 +294,15 @@
           <li>Espace d'administration</li>
         </ul>
         <p class="plan-time">2 à 4 semaines</p>
-        <a href="#contact" class="btn btn-primary btn-corner" data-brief="E-commerce">Demander un devis</a>
+        <a href="#contact" class="btn btn-primary btn-corner" data-brief="E-commerce">Choisir cette formule</a>
       </article>
 
-      <article class="plan">
+      <article class="plan" data-tilt3d>
+        <span class="plan-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.500 4l-3 16"/></svg></span>
         <p class="plan-tag">03 / sur mesure</p>
         <h3>Application web</h3>
         <p class="plan-for">Un outil unique : réservation, vote, gestion, plateforme.</p>
-        <p class="plan-price"><small>à partir de</small><strong data-count="600000">600 000</strong><span>FCFA</span></p>
+        <p class="plan-ideal"><span>Idéal pour</span>écoles, PME, startups, événements</p>
         <ul class="plan-list">
           <li>Comptes utilisateurs</li>
           <li>Base de données et administration</li>
@@ -298,17 +310,14 @@
           <li>Installable sur téléphone</li>
         </ul>
         <p class="plan-time">1 à 3 mois</p>
-        <a href="#contact" class="btn btn-ghost" data-brief="Application web / SaaS">Demander un devis</a>
+        <a href="#contact" class="btn btn-ghost" data-brief="Application web / SaaS">Choisir cette formule</a>
       </article>
 
-      <div class="plan-row">
-        <div>
-          <p class="plan-tag">04 / après la mise en ligne</p>
-          <p class="plan-row-title">Maintenance &amp; évolutions</p>
-          <p class="plan-for">Mises à jour, hébergement, nouvelles fonctions : on reste ensemble après la livraison.</p>
-        </div>
-        <p class="plan-row-price">Sur devis</p>
-        <a href="#contact" class="btn btn-dark" data-brief="Autre">En parler</a>
+      <div class="plan-assure">
+        <p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>Devis gratuit et sans engagement</p>
+        <p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>Prix fixé ensemble, selon votre budget</p>
+        <p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>Réponse sur WhatsApp ou par e-mail</p>
+        <a href="#contact" class="btn btn-dark btn-sm" data-brief="Autre">Je ne sais pas encore : conseillez-moi</a>
       </div>
     </div>
   </div>
@@ -319,33 +328,33 @@
   <div class="container about">
     <figure class="about-photo gallery reveal" id="gallery" aria-roledescription="carrousel" aria-label="Photos de Pharel Fofe">
       <div class="gallery-track" id="gallery-track">
-        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="1 sur 7" style="--photo:url('../photos/portrait-entier.jpg')">
-          <img src="assets/photos/portrait-entier.jpg" alt="Pharel Fofe, portrait dans un miroir" width="749" height="1080" decoding="async" draggable="false">
+        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="1 sur 7" style="--photo:url('../photos/portrait-pull.webp')">
+          <img src="assets/photos/portrait-pull.webp" alt="Pharel Fofe en pull bordeaux, chemise blanche et lunettes" width="752" height="1280" loading="lazy" decoding="async" draggable="false">
           <p class="gallery-cap"><span>portrait</span>Pharel Fofe Feukeng Tanko</p>
         </div>
-        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="2 sur 7" style="--photo:url('../photos/croquis-entier.jpg')">
+        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="2 sur 7" style="--photo:url('../photos/code-en-classe.webp')">
+          <img src="assets/photos/code-en-classe.webp" alt="Ordinateur portable affichant du code Java en salle de cours, à l'IUT de Douala" width="720" height="1280" loading="lazy" decoding="async" draggable="false">
+          <p class="gallery-cap"><span>en cours</span>Coder, chaque jour</p>
+        </div>
+        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="3 sur 7" style="--photo:url('../photos/equipe-iut.webp')">
+          <img src="assets/photos/equipe-iut.webp" alt="Pharel Fofe avec trois camarades en tenue bordeaux devant un bâtiment de l'IUT de Douala" width="810" height="1080" loading="lazy" decoding="async" draggable="false">
+          <p class="gallery-cap"><span>IUT de Douala</span>En équipe</p>
+        </div>
+        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="4 sur 7" style="--photo:url('../photos/bureau-rh.webp')">
+          <img src="assets/photos/bureau-rh.webp" alt="Pharel Fofe dans les bureaux de Solutions RH+ Emploi" width="810" height="1080" loading="lazy" decoding="async" draggable="false">
+          <p class="gallery-cap"><span>IT Support</span>Chez Solutions RH+ Emploi</p>
+        </div>
+        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="5 sur 7" style="--photo:url('../photos/croquis-entier.jpg')">
           <img src="assets/photos/croquis-entier.jpg" alt="Croquis papier d'une interface posé devant l'ordinateur affichant la version développée" width="810" height="1080" loading="lazy" decoding="async" draggable="false">
           <p class="gallery-cap"><span>méthode</span>Du croquis au code</p>
         </div>
-        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="3 sur 7" style="--photo:url('../photos/mairie.jpg')">
+        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="6 sur 7" style="--photo:url('../photos/mairie.jpg')">
           <img src="assets/photos/mairie.jpg" alt="Pharel Fofe en costume, avec trois autres personnes devant la mairie de Douala" width="720" height="1280" loading="lazy" decoding="async" draggable="false">
           <p class="gallery-cap"><span>mairie de Douala</span>Côté professionnel</p>
         </div>
-        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="4 sur 7" style="--photo:url('../photos/campus-entier.jpg')">
-          <img src="assets/photos/campus-entier.jpg" alt="Bâtiments et pelouse du campus" width="810" height="1080" loading="lazy" decoding="async" draggable="false">
-          <p class="gallery-cap"><span>campus</span>Là où j'étudie</p>
-        </div>
-        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="5 sur 7" style="--photo:url('../photos/bibliotheque-entiere.jpg')">
-          <img src="assets/photos/bibliotheque-entiere.jpg" alt="Étudiants au travail dans la bibliothèque, devant les rayonnages" width="720" height="1280" loading="lazy" decoding="async" draggable="false">
-          <p class="gallery-cap"><span>bibliothèque</span>Là où j'apprends</p>
-        </div>
-        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="6 sur 7" style="--photo:url('../photos/passions-entier.jpg')">
-          <img src="assets/photos/passions-entier.jpg" alt="Pharel en maillot de football, manette à la main" width="810" height="1080" loading="lazy" decoding="async" draggable="false">
+        <div class="gallery-slide is-video" role="group" aria-roledescription="diapositive" aria-label="7 sur 7" style="--photo:url('../photos/passion-gaming-poster.webp')">
+          <video src="assets/videos/passion-gaming.mp4" poster="assets/photos/passion-gaming-poster.webp" width="576" height="1024" muted loop playsinline preload="none" aria-label="Vidéo : une partie de jeu de football à la manette"></video>
           <p class="gallery-cap"><span>passions</span>Football &amp; gaming</p>
-        </div>
-        <div class="gallery-slide" role="group" aria-roledescription="diapositive" aria-label="7 sur 7" style="--photo:url('../photos/selfie.jpg')">
-          <img src="assets/photos/selfie.jpg" alt="Pharel Fofe en tenue de travail" width="720" height="1280" loading="lazy" decoding="async" draggable="false">
-          <p class="gallery-cap"><span>quotidien</span>En tenue d'atelier</p>
         </div>
       </div>
       <div class="gallery-ui">
@@ -361,27 +370,28 @@
         <h2>Moi, c'est Pharel.</h2>
       </header>
       <p class="about-statement reveal">J'aide les entrepreneurs et les particuliers à <mark>donner vie à leurs idées</mark> numériques.</p>
-      <p class="about-text reveal">Étudiant en génie informatique à l'IUT de Douala, je crée des sites et des applications depuis 2024. Mon objectif : un résultat beau, simple à utiliser, et qui sert vraiment vos clients.</p>
+      <p class="about-text reveal">Développeur web et prompt engineer, étudiant en génie informatique à l'IUT de Douala et président du club technologique de l'AE/IUT. Je crée des sites et des applications depuis 2024, dont RelBrain AI et BiJECK, deux projets que j'ai lancés. Mon objectif : un résultat beau, simple à utiliser, et qui sert vraiment vos clients.</p>
 
       <ul class="hl-grid reveal" id="hl-grid" aria-label="Ce que je sais faire">
         <li class="hl-glow" aria-hidden="true"></li>
         <li><img src="html5.svg" alt="" width="20" height="20"><b>Sites web</b><span>Rapides, adaptés au téléphone</span></li>
-        <li><img src="reactjs.svg" alt="" width="20" height="20"><b>Applications</b><span>React, Next.js, TypeScript</span></li>
+        <li><img src="reactjs.svg" alt="" width="20" height="20"><b>Applications</b><span>Web et mobile</span></li>
         <li><img src="supabase.svg" alt="" width="20" height="20"><b>Bases de données</b><span>Supabase, PostgreSQL, SQL</span></li>
         <li><img src="figma.svg" alt="" width="20" height="20"><b>Design</b><span>Maquettes Figma sur mesure</span></li>
-        <li><img src="python.svg" alt="" width="20" height="20"><b>Automatisation</b><span>Scripts Python</span></li>
-        <li><span class="hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.800 4.700L18.500 9.500l-4.700 1.800L12 16l-1.800-4.700L5.500 9.500l4.700-1.800L12 3z"/></svg></span><b>IA intégrée</b><span>Fonctions intelligentes</span></li>
-        <li><span class="hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5.500c0 4.300-2.900 7.700-7 9.500-4.100-1.800-7-5.200-7-9.500V6l7-3z"/><path d="M9 12l2.200 2.200L15.200 10"/></svg></span><b>Sécurité</b><span>Données protégées</span></li>
-        <li><span class="hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="2.500" width="14" height="19" rx="2.500"/><path d="M10 18.500h4"/></svg></span><b>Installable</b><span>Comme une appli (PWA)</span></li>
+        <li><span class="hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.800 4.700L18.500 9.500l-4.700 1.800L12 16l-1.800-4.700L5.500 9.500l4.700-1.800L12 3z"/></svg></span><b>Prompt engineering</b><span>IA et automatisation</span></li>
+        <li><span class="hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5.500c0 4.300-2.900 7.700-7 9.500-4.100-1.800-7-5.200-7-9.500V6l7-3z"/><path d="M9 12l2.200 2.200L15.200 10"/></svg></span><b>Sécurité</b><span>Sauvegardes, protection</span></li>
+        <li><span class="hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><b>Support informatique</b><span>Serveurs, réseau, matériel</span></li>
+        <li><img src="python.svg" alt="" width="20" height="20"><b>Python</b><span>Scripts et outils</span></li>
       </ul>
 
       <div class="about-foot reveal">
         <ul class="about-facts">
           <li><b>Douala</b> Cameroun</li>
           <li><b>IUT</b> Génie informatique</li>
+          <li><b>AE/IUT</b> Président du club tech</li>
           <li><b>FR · EN</b> Langues</li>
         </ul>
-        <a href="PharelFOFECV.png" class="btn btn-ghost btn-sm" download>
+        <a href="assets/downloads/pharel-fofe-cv.pdf" class="btn btn-ghost btn-sm" download>
           Télécharger mon CV
           <svg class="btn-arrow down" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg>
         </a>
@@ -390,8 +400,54 @@
   </div>
 </section>
 
+<!-- ═══════════ CERTIFICATION & PARCOURS ═══════════ -->
+<section class="section section-tint section-tight" id="certification">
+  <div class="container creds">
+    <a class="holo reveal" href="https://academy.claude.com/verify/921b37d6a7e7847bdce77daa5f3c99e4" target="_blank" rel="noopener" data-tilt3d="strong" aria-label="Vérifier mon badge Claude Code in Action sur Claude Academy">
+      <img src="assets/photos/badge-claude-code.jpg" alt="Badge Claude Code in Action délivré par Claude Academy à Fofe Feukeng Tanko Pharel le 13 décembre 2026" width="1000" height="682" loading="lazy" decoding="async">
+      <span class="holo-glare" aria-hidden="true"></span>
+      <span class="holo-verified" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>Vérifié</span>
+    </a>
+
+    <div class="creds-body">
+      <header class="reveal">
+        <p class="eyebrow"><span>★</span> Certification &amp; parcours</p>
+        <h2>Formé, certifié,<br>engagé.</h2>
+      </header>
+      <div class="creds-grid">
+        <article class="cred reveal">
+          <p class="cred-tag">Certification · déc. 2026</p>
+          <h3>Claude Code in Action</h3>
+          <p>Badge de fin de cours délivré par Claude Academy : développer plus vite et mieux avec l'assistant de code Claude.</p>
+          <div class="cred-links">
+            <a class="link-arrow" href="https://academy.claude.com/verify/921b37d6a7e7847bdce77daa5f3c99e4" target="_blank" rel="noopener">Vérifier le badge <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
+            <a class="link-arrow" href="assets/downloads/badge-claude-code-in-action.pdf" target="_blank" rel="noopener">PDF <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
+          </div>
+        </article>
+        <article class="cred cred-club reveal">
+          <img class="cred-logo" src="assets/photos/logo-ae-iut.webp" alt="Logo de l'Association des étudiants de l'IUT de Douala" width="1024" height="1024" loading="lazy" decoding="async">
+          <p class="cred-tag">Engagement · AE/IUT</p>
+          <h3>Président du club technologique</h3>
+          <p><b>Association des étudiants de l'IUT de Douala</b> · j'anime le club tech de l'AE/IUT.</p>
+        </article>
+        <article class="cred reveal">
+          <p class="cred-tag">Expérience · juil. – déc. 2026</p>
+          <h3>IT Support</h3>
+          <p><b>Solutions RH+ Emploi SARL</b> · administration des serveurs, du réseau local et de la messagerie, mise en place des politiques de sécurité.</p>
+        </article>
+        <article class="cred reveal">
+          <p class="cred-tag">Formation · en cours</p>
+          <h3>Génie informatique</h3>
+          <p><b>IUT de Douala</b> · DUT et Licence en génie informatique.</p>
+          <a class="link-arrow" href="assets/downloads/pharel-fofe-cv.pdf" download>Télécharger mon CV <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ═══════════ RESSOURCES ═══════════ -->
-<section class="section section-tint section-tight" id="ressources">
+<section class="section section-tight" id="ressources">
   <div class="container">
     <div class="res reveal">
       <a class="res-cover" href="assets/downloads/code-first-manuel-developpeur-web.pdf" download aria-label="Télécharger le manuel CODE FIRST">
@@ -414,8 +470,8 @@
   </div>
 </section>
 
-<!-- ═══════════ CONTACT ═══════════ -->
-<section class="section" id="contact">
+<!-- ═══════════ CONTACT PAR ÉTAPES ═══════════ -->
+<section class="section section-tint" id="contact">
   <div class="container">
     <div class="contact-card reveal">
       <div class="contact-glow" aria-hidden="true"></div>
@@ -423,20 +479,28 @@
       <div class="contact-intro">
         <p class="eyebrow"><span>05</span> Contact</p>
         <h2>Parlons de<br>votre projet.</h2>
-        <p class="section-lead">Dites-moi ce que vous voulez créer. Je vous réponds avec une proposition et un devis gratuit.</p>
+        <p class="section-lead">4 petites étapes, moins de 2 minutes. Je vous réponds avec une proposition et un devis gratuit.</p>
 
-        <div class="contact-mail">
-          <a href="mailto:fofepharel@gmail.com" id="contact-email">fofepharel@gmail.com</a>
-          <button type="button" class="copy-btn" id="copy-email" aria-label="Copier l'adresse e-mail">
-            <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="8" height="8" rx="1.500"/><path d="M3 10.500V4a1 1 0 0 1 1-1h6.500"/></svg>
-            <span>Copier</span>
-          </button>
+        <div class="cube-scene" aria-hidden="true">
+          <div class="cube" id="lead-cube">
+            <span class="cube-face f1"><b>01</b>Projet</span>
+            <span class="cube-face f2"><b>02</b>Besoins</span>
+            <span class="cube-face f3"><b>03</b>Vous</span>
+            <span class="cube-face f4"><b>04</b>Envoi</span>
+            <span class="cube-face f5"></span>
+            <span class="cube-face f6"></span>
+          </div>
         </div>
 
         <ul class="contact-details">
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
             <a href="tel:+237683398814">+237 683 398 814</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            <a href="mailto:fofepharel@gmail.com" id="contact-email">fofepharel@gmail.com</a>
+            <button type="button" class="copy-btn" id="copy-email" aria-label="Copier l'adresse e-mail"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="8" height="8" rx="1.500"/><path d="M3 10.500V4a1 1 0 0 1 1-1h6.500"/></svg><span>Copier</span></button>
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.200-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg>
@@ -453,39 +517,90 @@
         </ul>
       </div>
 
-      <form class="contact-form" id="contact-form" novalidate>
-        <div class="form-row">
-          <label class="field">
-            <span>Nom</span>
-            <input type="text" name="name" autocomplete="name" placeholder="Votre nom" required>
-          </label>
-          <label class="field">
-            <span>E-mail</span>
-            <input type="email" name="email" autocomplete="email" placeholder="vous@exemple.com" required>
-          </label>
-        </div>
-        <fieldset class="brief">
-          <legend>Votre projet</legend>
-          <div class="brief-chips" id="brief-chips">
-            <button type="button" data-brief="Site vitrine">Site vitrine</button>
-            <button type="button" data-brief="E-commerce">E-commerce</button>
-            <button type="button" data-brief="Application web / SaaS">Application web</button>
-            <button type="button" data-brief="Autre">Autre</button>
+      <form class="lead" id="lead-form" novalidate aria-labelledby="lead-title">
+        <p class="sr-only" id="lead-title">Demande de devis en 4 étapes</p>
+        <ol class="lead-steps" id="lead-steps">
+          <li class="is-current"><span>1</span>Projet</li>
+          <li><span>2</span>Besoins</li>
+          <li><span>3</span>Vous</li>
+          <li><span>4</span>Validation</li>
+          <li class="lead-steps-bar" aria-hidden="true"><i id="lead-bar"></i></li>
+        </ol>
+
+        <div class="lead-viewport">
+          <div class="lead-track" id="lead-track">
+
+            <fieldset class="lead-step" data-step="1">
+              <legend>Quel projet voulez-vous créer&nbsp;?</legend>
+              <div class="lead-types">
+                <label class="lead-type"><input type="radio" name="type" value="Site vitrine" required>
+                  <span class="lt-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2.500"/><path d="M3 8.500h18M8 21h8"/></svg></span><b>Site vitrine</b><small>Présenter mon activité</small></label>
+                <label class="lead-type"><input type="radio" name="type" value="Boutique en ligne">
+                  <span class="lt-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 7h14l-1.500 9.500a2 2 0 0 1-2 1.500h-7a2 2 0 0 1-2-1.500L5 7z"/><path d="M9 7V5.500a3 3 0 0 1 6 0V7"/></svg></span><b>Boutique en ligne</b><small>Vendre, recevoir des commandes</small></label>
+                <label class="lead-type"><input type="radio" name="type" value="Application web">
+                  <span class="lt-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.500 4l-3 16"/></svg></span><b>Application web</b><small>Un outil sur mesure</small></label>
+                <label class="lead-type"><input type="radio" name="type" value="Autre / je ne sais pas encore">
+                  <span class="lt-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 0 1 4.800 1c0 1.700-2.300 2-2.300 3.500M12 17.200v.1"/></svg></span><b>Je ne sais pas encore</b><small>Conseillez-moi</small></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="lead-step" data-step="2">
+              <legend>De quoi avez-vous besoin&nbsp;?</legend>
+              <p class="lead-hint">Plusieurs choix possibles</p>
+              <div class="lead-chips">
+                <label><input type="checkbox" name="features" value="Paiement Mobile Money"><span>Paiement Mobile Money</span></label>
+                <label><input type="checkbox" name="features" value="Commande WhatsApp"><span>Commande WhatsApp</span></label>
+                <label><input type="checkbox" name="features" value="Espace d'administration"><span>Espace d'administration</span></label>
+                <label><input type="checkbox" name="features" value="Réservation en ligne"><span>Réservation en ligne</span></label>
+                <label><input type="checkbox" name="features" value="Plusieurs langues"><span>Plusieurs langues</span></label>
+                <label><input type="checkbox" name="features" value="Je ne sais pas encore"><span>Je ne sais pas encore</span></label>
+              </div>
+              <p class="lead-sub">Pour quand&nbsp;?</p>
+              <div class="lead-chips lead-chips-radio">
+                <label><input type="radio" name="delay" value="Urgent" required><span>Urgent</span></label>
+                <label><input type="radio" name="delay" value="Sous 1 mois"><span>Sous 1 mois</span></label>
+                <label><input type="radio" name="delay" value="2 à 3 mois"><span>2 à 3 mois</span></label>
+                <label><input type="radio" name="delay" value="Flexible"><span>Flexible</span></label>
+              </div>
+              <label class="field"><span>Votre idée en quelques mots (facultatif)</span>
+                <textarea name="idea" rows="3" placeholder="Ex. : un site pour mon restaurant avec le menu et la commande sur WhatsApp"></textarea></label>
+            </fieldset>
+
+            <fieldset class="lead-step" data-step="3">
+              <legend>Comment vous joindre&nbsp;?</legend>
+              <label class="field"><span>Votre nom</span><input type="text" name="name" autocomplete="name" placeholder="Votre nom" required></label>
+              <div class="form-row">
+                <label class="field"><span>WhatsApp ou téléphone</span><input type="tel" name="phone" autocomplete="tel" placeholder="+237 6XX XX XX XX"></label>
+                <label class="field"><span>E-mail (facultatif)</span><input type="email" name="email" autocomplete="email" placeholder="vous@exemple.com"></label>
+              </div>
+              <label class="field"><span>Votre activité ou entreprise (facultatif)</span><input type="text" name="activity" placeholder="Ex. : restaurant, boutique de vêtements…"></label>
+              <p class="lead-hint">Un numéro WhatsApp ou un e-mail suffit pour que je vous réponde.</p>
+            </fieldset>
+
+            <fieldset class="lead-step" data-step="4">
+              <legend>Tout est bon&nbsp;?</legend>
+              <dl class="lead-recap" id="lead-recap"></dl>
+              <p class="lead-sub">Envoyer ma demande par</p>
+              <div class="lead-send">
+                <button type="submit" class="btn btn-primary btn-corner" value="whatsapp"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.700 13.600L3 21l4.600-1.200A9 9 0 1 0 12 3z"/><path d="M9 8.300c-.300 3 2.700 6.300 6.200 6.600l1-1.600-2-1-.800.900c-1-.400-1.900-1.300-2.300-2.300l.900-.800-1-2-2 .200z"/></svg>WhatsApp</button>
+                <button type="submit" class="btn btn-ghost" value="email"><svg viewBox="0 0 24 24" class="wa-icon" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>E-mail</button>
+              </div>
+            </fieldset>
+
+            <div class="lead-step lead-done" data-step="5">
+              <span class="lead-done-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>
+              <p class="lead-done-title">C'est parti&nbsp;!</p>
+              <p>Votre message est prêt dans <span id="lead-channel">WhatsApp</span> : il ne reste qu'à l'envoyer. Je vous réponds au plus vite avec une proposition.</p>
+              <button type="button" class="btn btn-ghost btn-sm" id="lead-restart">Faire une nouvelle demande</button>
+            </div>
           </div>
-        </fieldset>
-        <label class="field">
-          <span>Sujet</span>
-          <input type="text" name="subject" placeholder="Site web, application…">
-        </label>
-        <label class="field">
-          <span>Message</span>
-          <textarea name="message" rows="4" placeholder="Votre idée en quelques lignes : activité, objectif, délai souhaité…" required></textarea>
-        </label>
-        <button type="submit" class="btn btn-primary btn-block btn-corner">
-          Recevoir mon devis gratuit
-          <svg class="btn-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-        </button>
-        <p class="form-note" id="form-note" role="status">Le message s'ouvre dans votre application de messagerie.</p>
+        </div>
+
+        <div class="lead-nav" id="lead-nav">
+          <button type="button" class="lead-back" id="lead-back"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg>Retour</button>
+          <p class="lead-error" id="lead-error" role="alert"></p>
+          <button type="button" class="btn btn-dark" id="lead-next">Continuer <svg class="btn-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+        </div>
       </form>
     </div>
   </div>
@@ -513,6 +628,7 @@
 
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/effects.js" defer></script>
+<script src="assets/js/lead.js" defer></script>
 <script src="assets/js/projects.js" defer></script>
 </body>
 </html>
